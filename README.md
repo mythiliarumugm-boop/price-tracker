@@ -180,12 +180,4 @@ python scripts/test_alert.py
 - [ ] Price prediction with a simple time-series model
 - [ ] CI pipeline with GitHub Actions
 
----
 
-## 📄 License
-
-MIT. See [LICENSE](LICENSE).
-
-## 🙏 Acknowledgments
-
-Originally based on [Narahari2364/price-tracker](https://github.com/Narahari2364/price-tracker).
